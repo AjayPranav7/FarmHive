@@ -3,6 +3,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "npm --prefix server install && npx --prefix server prisma generate && npm --prefix client install && npm --prefix client run build"
+    "build": "npm --prefix server install && npx --prefix server prisma generate --schema=./server/prisma/schema.prisma && npm --prefix client install && npm --prefix client run build"
   }
 }
