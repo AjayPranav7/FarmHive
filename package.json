@@ -1,0 +1,8 @@
+{
+  "name": "farmhive",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm --prefix server install && npx --prefix server prisma generate && npm --prefix client install && npm --prefix client run build"
+  }
+}
